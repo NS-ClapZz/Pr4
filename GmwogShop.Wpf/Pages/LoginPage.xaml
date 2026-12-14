@@ -1,0 +1,22 @@
+<Page x:Class="GmwogShop.Wpf.Pages.LoginPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Вход" Background="White">
+    <Grid>
+        <Border Width="340" VerticalAlignment="Center" HorizontalAlignment="Center"
+                BorderBrush="#CCCCCC" BorderThickness="1" Padding="20" Background="#FAFAFA">
+            <StackPanel>
+                <TextBlock Text="Вход в аккаунт" FontSize="18" Margin="0,0,0,14" />
+
+                <TextBlock Text="Логин" FontSize="13" />
+                <TextBox x:Name="TxtLogin" Margin="0,2,0,10" />
+
+                <TextBlock Text="Пароль" FontSize="13" />
+                <PasswordBox x:Name="PwdPass" Margin="0,2,0,14" />
+
+                <Button Content="Войти" Style="{StaticResource PrimaryButton}" Click="BtnLogin_Click" Margin="0,0,0,6" />
+                <Button Content="Создать аккаунт" Click="BtnToReg_Click" Margin="0" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>
