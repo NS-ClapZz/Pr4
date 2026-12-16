@@ -1,0 +1,25 @@
+<Page x:Class="GmwogShop.Wpf.Pages.RegisterPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Регистрация" Background="White">
+    <Grid>
+        <Border Width="340" VerticalAlignment="Center" HorizontalAlignment="Center"
+                BorderBrush="#CCCCCC" BorderThickness="1" Padding="20" Background="#FAFAFA">
+            <StackPanel>
+                <TextBlock Text="Регистрация" FontSize="18" Margin="0,0,0,14" />
+
+                <TextBlock Text="Логин" FontSize="13" />
+                <TextBox x:Name="TxtLogin" Margin="0,2,0,10" />
+
+                <TextBlock Text="Пароль" FontSize="13" />
+                <PasswordBox x:Name="PwdPass" Margin="0,2,0,10" />
+
+                <TextBlock Text="Повторите пароль" FontSize="13" />
+                <PasswordBox x:Name="PwdConfirm" Margin="0,2,0,14" />
+
+                <Button Content="Зарегистрироваться" Style="{StaticResource PrimaryButton}" Click="BtnReg_Click" Margin="0,0,0,6" />
+                <Button Content="Уже есть аккаунт" Click="BtnToLogin_Click" Margin="0" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>
