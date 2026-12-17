@@ -9,7 +9,7 @@
             <RowDefinition Height="210" />
         </Grid.RowDefinitions>
 
-        <DockPanel Grid.Row="0" Margin="0,0,0,10">
+        <DockPanel Grid.Row="0" Margin="0,0,0,10" LastChildFill="False">
             <TextBlock Text="История заказов" FontSize="20" DockPanel.Dock="Left" />
             <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" VerticalAlignment="Center">
                 <TextBlock Text="Сортировка:" VerticalAlignment="Center" Margin="0,0,6,0" FontSize="13" />
